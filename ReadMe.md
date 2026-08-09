@@ -163,7 +163,7 @@ A separate script queries `risk_predictions` for the current highest-risk orders
 ## 3) n8n — AI Alert Automation Pipeline
 
 <p align="center">
-  <img src="./snaps/workflow.png" alt="n8n Workflow" width="1000"/>
+  <img src="./snaps/workflow2.png" alt="n8n Workflow" width="1000"/>
 </p>
 
 An **n8n automation workflow** runs every 6 hours and processes the current highest-risk orders through Google's Gemini AI.
@@ -236,18 +236,6 @@ For each high-risk order, Gemini receives: order ID, risk level, primary risk fa
 
 - Summarizes AI-generated insights for the highest-risk orders
 - Highlights affected categories, states, and sellers
-
----
-
-### Page 5 – Order Drill-Down
-
-<p align="center">
-  <img src="./snaps/pg-5.png" width="800"/>
-</p>
-
-- Searchable order-level view
-- Displays risk score, delivery days, and AI-generated alert text per order
-- Supports targeted follow-up on individual high-risk orders
 
 ---
 
